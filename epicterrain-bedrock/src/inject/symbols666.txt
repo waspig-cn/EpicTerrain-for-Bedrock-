@@ -1,0 +1,11 @@
+0x085C8660 loadChunk
+0x0311F8C0 setBlockSimple
+0x03133A10 _setBiome
+0x03136230 recomputeHeightMap
+0x0311E960 getBlock
+0x031335C0 getBiome
+0x031200D0 setPreWorldGenHeightMap
+0x085CAC90 structurePostProcessChunk
+0x085CB620 decorationPostProcessChunk
+0x085A3030 decorateWorldGenLoadChunk
+0x03AF1A40 lookupByName_BiomeRegistry
